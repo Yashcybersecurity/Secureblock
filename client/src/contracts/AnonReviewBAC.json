@@ -1,0 +1,49 @@
+{
+  "contractName": "AnonReviewBAC",
+  "abi": [
+    {
+      "inputs": [],
+      "name": "initializeReview",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "bytes32",
+          "name": "paperId",
+          "type": "bytes32"
+        }
+      ],
+      "name": "submitPaper",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "bytes32",
+          "name": "paperId",
+          "type": "bytes32"
+        },
+        {
+          "internalType": "string",
+          "name": "review",
+          "type": "string"
+        },
+        {
+          "internalType": "uint256",
+          "name": "score",
+          "type": "uint256"
+        }
+      ],
+      "name": "submitReview",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    }
+  ],
+  "bytecode": "0x"
+}
